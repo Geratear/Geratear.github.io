@@ -154,10 +154,6 @@
           
           <category> 其它 </category>
           
-          <category> 生活 </category>
-          
-          <category> 技术 </category>
-          
       </categories>
       
       
@@ -165,9 +161,9 @@
             
             <tag> 其它 </tag>
             
-            <tag> 生活 </tag>
+            <tag> 个人简介 </tag>
             
-            <tag> 个人经历 </tag>
+            <tag> 生活 </tag>
             
         </tags>
       
