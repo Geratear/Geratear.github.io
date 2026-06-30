@@ -244,8 +244,11 @@ mark {
     background-image: linear-gradient(to right, #6DD0F2 0%, #F59ABE 100%);
 }
 
+/*修改颜色*/
+/*background-color: #1a237e*/
+
 .text-color {
-    color: #0f9d58 !important;
+    color: #FFB6C1;
 }
 
 .white-color {
@@ -2027,6 +2030,7 @@ footer .copy-right {
 .nav-menu {
 }
 
+
 .nav-menu li .sub-nav {
     position: absolute;
     top: 66px;
@@ -2051,7 +2055,7 @@ footer .copy-right {
     padding: 0;
     display: inline-block;
     border-radius: 5px;
-    color: #000;
+    color: #FFB6C1;
 }
 
 .nav-show i[aria-hidden=true] {
@@ -2067,7 +2071,7 @@ footer .copy-right {
 }
 
 .menus_item_child {
-    background-color: rgba(255, 255, 255, .8);
+    background-color: rgba(252, 255, 255, .8);
     width: fit-content;
     border-radius: 10px;
     -webkit-box-shadow: 0 5px 20px -4px rgba(0, 0, 0, .5);
